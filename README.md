@@ -133,6 +133,9 @@ Fhenix is live on the following testnets: **Base**, **Arbitrum**, and **Ethereum
 
 *Projects and applications built on Fhenix will be listed here as they emerge.*
 
+- [Walnut](https://walnut-finance.vercel.app) - Open-source confidential lending market on CoFHE where amounts, positions and the action taken stay encrypted, live on Arbitrum Sepolia and Ethereum Sepolia
+  - Related: [Source code](https://github.com/Iam-jayant/walnut) | [Demo video](https://youtu.be/L2aauu-dveU)
+
 ---
 
 ## 🌟 Design Partners & Case Studies
